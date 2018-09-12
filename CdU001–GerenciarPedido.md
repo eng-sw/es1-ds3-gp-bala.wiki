@@ -8,18 +8,19 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Gerenciar Pedido)"/>
 
-**Resumo**: resumo do caso de uso.  
-**Tipo**: Concreto / Abstrato  
+**Resumo**: Gerência do pedido do cliente. 
+**Tipo**: Concreto 
 **Atores**:  
- - *Primário*: Definir o ator primário  
- - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
+ - *Primário*: Funcionário 
+ - *Secundário*: Barista
 
 ## Fluxo Principal de Eventos:
-P1. O ator solicita alguma coisa.  
-P2. O sistema apresenta as opções de consulta e alteração. ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
-P3. O ator escolhe a opção de consulta. ([A1](#a1))   
-P4. ...
-
+P1. Depois de receber as informações do pedido feitas pelo cliente, o funcionário solicita que o barista o faça.  
+P2. O barista verifica se é possível fazer o pedido.
+P3. Caso possa, o barista inicia o pedido.  
+P4. Quando acabado o pedido feito é dado ao funcionário.
+p5. O funcionário entrega o pedido ao cliente.
+p6. Quando estiver satisfeito o cliente paga.
 ## Fluxos Alternativos:  
 
 <a name="a1"/>    
