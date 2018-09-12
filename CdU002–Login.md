@@ -6,41 +6,14 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Gerenciar Pedido)"/>
+<img src="http://yuml.me/ifdog/diagram/usecase/[Funcionário]-(Login)"/>
 
-**Resumo**: resumo do caso de uso.  
-**Tipo**: Concreto / Abstrato  
+**Resumo**: O funcionário deverá acessar o sistema com seu email e senha.  
+**Tipo**: Concreto
 **Atores**:  
- - *Primário*: Definir o ator primário  
- - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
+ - *Primário*: Funcionário
 
 ## Fluxo Principal de Eventos:
-P1. O ator solicita alguma coisa.  
-P2. O sistema apresenta as opções de consulta e alteração. ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
-P3. O ator escolhe a opção de consulta. ([A1](#a1))   
+P1. O ator preenche o formulário com seu email e sua senha ([IV001](./prototipos#iv001), [RNG001] 
+P3. Caso os dados estejam errados exibe mensagem de erro  [MSG001]   
 P4. ...
-
-## Fluxos Alternativos:  
-
-<a name="a1"/>    
-
-### A1 Título do Fluxo  
-A1.1. Passo do fluxo alternativo.  
-A1.2. Passo do fluxo alternativo.  
-A1.3. Passo do fluxo alternativo.  
-
-<a name="a2"/>
-
-### A2. Título do fluxo.
-A2.1. Passo do fluxo alternativo.  
-A2.2. Passo do fluxo alternativo.  
-A2.3. Passo do fluxo alternativo.  
-
-## Fluxos de Exceção:  
-
-<a name="e1"/>
-
-### E1. Título do fluxo.  
-E1.1. Passo do fluxo.  
-E1.2. Passo do fluxo.  
-E1.3. Passo do fluxo.  
