@@ -3,7 +3,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-04/09/2018|1.0|Regras de Negócio|Alex, Bruno e Fabrício
+04/09/2018|1.0|Regras de Negócio|Alex, Bruno,  Fabrício e Ketlyn
 ## 1. Regras de Negócio
   
 ### RNG001  
@@ -25,9 +25,10 @@ Quando um pedido for realizado deve seguir uma sequencia de passos.
 ***
 
 ## 2. Mensagens do Sistema  
-<sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
 ### MSG001:  
-Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
+Email ou senha inválidos [**Erro**]  
 ### MSG002:  
-Mensagem a ser apresentada...
+Pedido Realizado [**Notificação**]  
+### MSG003:  
+Pedido X pronto [**Alerta**] 
