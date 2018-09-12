@@ -6,19 +6,17 @@ Data|Versão|Descrição|Autor
 |1.0||
   
 ## 1. Objetivo  
-_O propósito deste documento é coletar, analisar e definir as necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
-A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos os envolvidos uma descrição compreensível deste e suas macro-funcionalidades.
-O Documento de Visão documenta as necessidades e funcionalidades do sistema_
+_O propósito deste sistema é gerir uma cafeteria, incluindo pedidos e cobranças_
 
 ## 2. Descrição do Problema  
-<sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
+<sub>_Um dos grandes problemas de estabelecimentos deste tipo são as comandas geradas em papel, o que dificulta psoteriormente na gestão do estabelecimento e dá ao cliente a responsabilidade de controlar seu consumo, sendo possível cometer fraudes contra o estabelecimento, com o sistema em questão, a comanda fica sob responsabilidade do restaurante, dificultando fraudes contra o mesmo._</sub>  
 
 
 O problema de|**DESCREVER O PROBLEMA** 
 -------------|-------------------------------------
-afeta|**OS INTERESSADOS AFETADOS PELO PROBLEMA**  
-cujo impacto é|**QUAL É O IMPACTO DO PROBLEMA?** 
-uma boa solução seria|**LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**
+afeta|**Estabelecimentos de alimentação**  
+cujo impacto é|**Perca financeira por fraudes e falta de  controle do negócio** 
+uma boa solução seria|**Controle de consumo por parte do estabelecimento**
 
 
 ## 3. Definição das Partes Interessadas  
@@ -34,8 +32,10 @@ _Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_D
 
 Nome|Descrição|Responsabilidades
 -----|------|---------
-_Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
-
+Alexsander |-| Criar os protótipos de tela
+Bruno |-| Criar a wiki
+Fabricio |-| Criar o caso de uso
+Ketlyn |-| Levantar os requisitos
 
 
 ## 4. Descrição do Produto  
@@ -43,12 +43,12 @@ _Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_D
 
 Para| **CONSUMIDOR FINAL**  
 ----|------  
-Que | **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE**   
-O   | **NOME DO PRODUTO**   
-É um| **CATEGORIA DO PRODUTO**   
-Que | **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?**   
-Ao contrário| **CONCORRENTES NO MERCADO**   
-Nosso produto| **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**   
+Que | **Controle de cafeterias**   
+O   | **EspressoManager**   
+É um| **Sistema de Gestão**   
+Que | **Auxilia a gestão e evita fraudes**   
+Ao contrário| ** - **   
+Nosso produto| **Ferramentas exclusivamente pensadas para cafeterias**   
 
 
 ## 5. Necessidades e Funcionalidades do Produto  
