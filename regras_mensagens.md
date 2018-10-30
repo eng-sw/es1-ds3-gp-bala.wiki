@@ -13,14 +13,17 @@ Somente funcionários devem acessar o sistema.
  - O gerente deve ter todas as funções
 
 ### RNG002  
-Quando um pedido for realizado deve seguir uma sequencia de passos.
+Um pedido deve ser aceito pelo barista.
 
- - Ser requerido ao garçom
- - Ser encaminhado para o preparo
- - Ser entregue ao cliente
- - Ser inserido na comanda
- - O gerente deve ter todas as funções 
+ - Barista deve verificar a disponibilidade de ingredientes antes de aceitar um pedido
 
+### RNG003
+As comandas só podem ser cadastradas e alteradas pelo gerente
+
+ - Cada comanda deve ter um identificador único
+
+### RNG004
+Todo funcionário pode fazer um pedido mas apenas o barista pode preparar o pedido
 
 ***
 
