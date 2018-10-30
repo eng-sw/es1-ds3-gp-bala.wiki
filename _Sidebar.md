@@ -1,7 +1,8 @@
 # Documentação do Sistema  
  - [Documento de Visão](./documento_visao)
  - [Glossário](./glossario)
- - [Diagramas](./diagrama-caso-de-uso)
+ - [Diagrama de Caso de Uso](./diagrama-caso-de-uso)
+ - [Diagrama de Atividade](./Diagrama-de-Atividade)
  - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
  - [Protótipos](./prototipos)
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
